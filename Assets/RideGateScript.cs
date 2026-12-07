@@ -6,7 +6,7 @@ using JetBrains.Annotations;
 using UnityEngine.AI;
 using UnityEngine.Networking;
 public class RideGateScript : MonoBehaviour{
-    public GameObject GateToControl; // target the gate
+    public MeshRenderer GateToControl; // target the gate
     public string api = "http://localhost:8080/api/state";
     void Start()
     {
@@ -33,7 +33,7 @@ public class RideGateScript : MonoBehaviour{
 
                     PlcState state = JsonUtility.FromJson<PlcState>(json);
                     // yes this is very basic but we are just seeing if the gate will appear, dissapear as a full animation was not part of the spec
-                    GateToControl.SetActive(state.SW_2);
+                    GateToControl.enabled = state.SW_2;
                     Debug.Log($"SW2 State: {state.SW_2} → Gate: {(state.SW_2 ? "CLOSED" : "OPEN")}");
                 }
                 else

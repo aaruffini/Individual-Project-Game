@@ -268,6 +268,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2075040740}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2075040741}
   m_SourcePrefab: {fileID: 100100000, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
 --- !u!1001 &153464946
 PrefabInstance:
@@ -2285,6 +2288,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
   m_PrefabInstance: {fileID: 104197026}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &2075040737 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
+  m_PrefabInstance: {fileID: 104197026}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &2075040740
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2297,7 +2305,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b36e08c825da047b0867ad1729a6bdf7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RideGateScript
-  GateToControl: {fileID: 2075040736}
+  GateToControl: {fileID: 2075040737}
+  api: http://localhost:8080/api/state
+--- !u!114 &2075040741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075040736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b36e08c825da047b0867ad1729a6bdf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RideGateScript
+  GateToControl: {fileID: 2075040737}
   api: http://localhost:8080/api/state
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
