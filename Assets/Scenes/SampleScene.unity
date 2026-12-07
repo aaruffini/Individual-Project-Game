@@ -219,35 +219,35 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.87
+      value: 5.2448153
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.72
+      value: 0.71
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 6.4
+      value: 10.617572
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071067
+      value: 0.023251541
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7071068
+      value: -0.023251588
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.7067243
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0.7067246
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -255,7 +255,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 176.231
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
       propertyPath: m_Name
@@ -264,7 +264,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2075040740}
   m_SourcePrefab: {fileID: 100100000, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
 --- !u!1001 &153464946
 PrefabInstance:
@@ -2276,6 +2279,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RideGatesPowerLight
   lightToControl: {fileID: 1757793818}
+  api: http://localhost:8080/api/state
+--- !u!1 &2075040736 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ef2f153726cb449159b69b74b143f99a, type: 3}
+  m_PrefabInstance: {fileID: 104197026}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2075040740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075040736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b36e08c825da047b0867ad1729a6bdf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RideGateScript
+  GateToControl: {fileID: 2075040736}
   api: http://localhost:8080/api/state
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

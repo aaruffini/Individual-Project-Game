@@ -53,6 +53,7 @@
     <Compile Include="Assets/TutorialInfo/Scripts/Readme.cs" />
     <Compile Include="Assets/RideRestraintsPowerLight.cs" />
     <Compile Include="Assets/LightScript.cs" />
+    <Compile Include="Assets/RideGateScript.cs" />
     <Compile Include="Assets/PlayerController.cs" />
     <Compile Include="Assets/RideControlPowerLight.cs" />
     <Compile Include="Assets/RideGatesPowerLight.cs" />
