@@ -3,16 +3,16 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using JetBrains.Annotations;
-
+using Vector3 = UnityEngine.Vector3;
 using UnityEngine.Networking;
+using System.Numerics;
 
 public class Motor1Controller : MonoBehaviour
 {
     public Transform motor;
     public string api = "http://localhost:8080/api/state";
 
-    public float rotationSpeed;
-
+    public Vector3 rotationSpeed = new Vector3(0f, 0f, 100f);
 
     void Start()
     {
@@ -37,7 +37,7 @@ public class Motor1Controller : MonoBehaviour
 
                     if (state.DC_Motor_1)
                     {
-                        motor.Rotate(rotationSpeed);
+                        motor.Rotate(rotationSpeed * Time.deltaTime, Space.World);
                     }
 
 
