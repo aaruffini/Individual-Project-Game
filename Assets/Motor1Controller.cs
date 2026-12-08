@@ -12,7 +12,7 @@ public class Motor1Controller : MonoBehaviour
     public Transform motor;
     public string api = "http://localhost:8080/api/state";
 
-    public Vector3 rotationSpeed = new Vector3(0f, 0f, 100f);
+    public Vector3 rotationSpeed = new Vector3(180f, 0f, 0f);
 
     void Start()
     {
