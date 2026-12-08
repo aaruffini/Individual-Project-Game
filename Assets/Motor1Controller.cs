@@ -41,7 +41,7 @@ public class Motor1Controller : MonoBehaviour
                     }
 
 
-                    Debug.Log($"Tower Light Red: {state.DC_Motor_1} → Light: {(state.DC_Motor_1 ? "ON" : "OFF")}");
+                    Debug.Log($"DC Motor 1: {state.DC_Motor_1} → DC Motor 1: {(state.DC_Motor_1 ? "ON" : "OFF")}");
                 }
                 else
                 {
