@@ -51,6 +51,7 @@
     <Compile Include="Assets/RideFaultLightScript.cs" />
     <Compile Include="Assets/RideRunningLightScript.cs" />
     <Compile Include="Assets/RestraintsController.cs" />
+    <Compile Include="Assets/NewMonoBehaviourScript.cs" />
     <Compile Include="Assets/TutorialInfo/Scripts/Readme.cs" />
     <Compile Include="Assets/RideRestraintsPowerLight.cs" />
     <Compile Include="Assets/LightScript.cs" />
